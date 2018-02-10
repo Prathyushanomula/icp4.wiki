@@ -14,6 +14,8 @@ The following is the code for Translate.java:
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and4.PNG)
 
+The following is the design for activity_main.xml:
+
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and5.PNG)
 
 The following is the code for AndroidManifest.xml:
