@@ -9,3 +9,5 @@ Welcome to the icp4 wiki!
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and4.PNG)
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and5.PNG)
+
+![](https://github.com/Prathyushanomula/icp4/blob/master/and6.PNG)
