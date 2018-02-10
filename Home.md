@@ -13,3 +13,5 @@ Welcome to the icp4 wiki!
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and6.PNG)
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op.PNG)
+
+![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op1.PNG)
