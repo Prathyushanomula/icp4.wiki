@@ -14,7 +14,11 @@ The following is the code for Translate.java:
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and5.PNG)
 
+The following is the code for AndroidManifest.java:
+
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and6.PNG)
+
+The following are the outputs for this code:
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op.PNG)
 
