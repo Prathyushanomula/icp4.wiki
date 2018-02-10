@@ -4,6 +4,8 @@ The following is the code for Mainactivity.java:
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and1.PNG)
 
+The following is the design for layout_translate.xml:
+
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and2.PNG)
 
 The following is the code for Translate.java:
