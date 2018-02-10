@@ -1,5 +1,7 @@
 Welcome to the icp4 wiki!
 
+The following is the code for Mainactivity.java:
+
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and1.PNG)
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/and2.PNG)
