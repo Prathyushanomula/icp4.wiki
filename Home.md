@@ -24,8 +24,8 @@ The following is the code for AndroidManifest.xml:
 
 The following are the outputs for this code:
 
+![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op2.PNG)
+
 ![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op.PNG)
 
 ![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op1.PNG)
-
-![](https://github.com/Prathyushanomula/icp4/blob/master/icp4op2.PNG)
